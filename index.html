@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050609">
+<title>ASCII FACE STUDIO — PRO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="#"><span>✳</span> ASCII FACE <i>STUDIO</i></a>
+<div class="header-right"><b class="pulse"></b> LOCAL RENDER ENGINE <small>PRO / 01</small></div>
+</header>
+<main>
+<section class="intro">
+<div class="kicker">CHARACTER PORTRAIT LAB <span>—</span> 01 / 03</div>
+<h1>Your face,<br><em>made of code.</em></h1>
+<p>Transform your portrait into a high-detail character composition. Your photo stays on your device — no upload, no account.</p>
+</section>
+<section class="layout">
+<div class="panel preview">
+<div class="panel-head">
+<span><b class="dots">● ● ●</b> portrait_output.exe</span>
+<span class="ready" id="status">● WAITING FOR IMAGE</span>
+</div>
+<div class="stage" id="stage">
+<canvas id="output" width="1080" height="1920"></canvas>
+<div class="empty" id="empty">
+<div class="plus">＋</div>
+<strong>Drop your portrait here</strong>
+<span>or select an image to begin</span>
+<button id="choose">UPLOAD FACE <b>↗</b></button>
+<small>JPG · PNG · WEBP · processed locally</small>
+</div>
+<div class="scan"></div>
+<div class="stage-label">ASCII FIELD <b>● LIVE</b></div>
+</div>
+<div class="foot">
+<span id="dimensions">OUTPUT / 1080 × 1920</span>
+<span>PORTRAIT MODE <b>9:16</b></span>
+</div>
+</div>
+<aside class="panel controls">
+<div class="panel-head">CONTROL DECK <span class="tag">PRO MODE</span></div>
+<div class="control-inner">
+<label class="upload" for="file">
+<span class="upload-icon">↑</span>
+<span><b>Choose your face photo</b><small>Front-facing, sharp and well lit works best</small></span>
+<strong>＋</strong>
+</label>
+<input id="file" type="file" accept="image/*" hidden>
+<div class="section-label">IMAGE DETAIL</div>
+<div class="slider">
+<div><label for="density">CHARACTER DENSITY</label><output id="densityOut">112</output></div>
+<input id="density" type="range" min="70" max="190" value="112">
+<small>More characters = finer facial detail</small>
+</div>
+<div class="slider">
+<div><label for="contrast">CONTRAST</label><output id="contrastOut">1.45</output></div>
+<input id="contrast" type="range" min="0.8" max="2.2" step=".05" value="1.45">
+</div>
+<div class="slider">
+<div><label for="sharp">DETAIL / EDGE BOOST</label><output id="sharpOut">0.65</output></div>
+<input id="sharp" type="range" min="0" max="1.5" step=".05" value=".65">
+</div>
+<div class="slider">
+<div><label for="brightness">BRIGHTNESS</label><output id="brightOut">1.00</output></div>
+<input id="brightness" type="range" min=".65" max="1.4" step=".05" value="1">
+</div>
+<div class="slider">
+<div><label for="chars">CHARACTER LANGUAGE</label></div>
+<select id="chars">
+<option value="dense">@#%X$*+=-:.</option>
+<option value="classic"> .:-=+*#%@</option>
+<option value="binary">01010110</option>
+<option value="blocks">█▓▒░ </option>
+<option value="matrix">アイウエオ0123</option>
+</select>
+</div>
+<div class="toggle">
+<span><b>Cinematic formation</b><small>Characters reveal from darkness</small></span>
+<label class="switch"><input id="animation" type="checkbox" checked><i></i></label>
+</div>
+<div class="actions">
+<button class="sub" id="reset">RESET</button>
+<button class="main-btn" id="render">RENDER FACE ↗</button>
+</div>
+<div class="exports">
+<button id="savePng" disabled>↓ EXPORT HD PNG</button>
+<button id="saveVideo" disabled>● CREATE VIDEO</button>
+</div>
+<p class="privacy">⌁ Private by design. Image processing happens entirely in this browser.</p>
+</div>
+</aside>
+</section>
+<section class="editor panel">
+<div class="editor-top">
+<span class="editor-dots">● ● ●</span>
+<span>ascii_eyes.py — Visual Studio Code</span>
+<span class="editor-live">● LIVE EDIT</span>
+</div>
+<div class="editor-tab">▣ &nbsp; ascii_eyes.py <i>●</i></div>
+<div class="editor-body">
+<div class="editor-gutter" id="editorGutter">01<br>02<br>03<br>04<br>05<br>06<br>07<br>08<br>09<br>10<br>11<br>12</div>
+<pre class="editor-code" id="editorCode"></pre>
+</div>
+<div class="editor-bottom">
+<span>Python</span>
+<span>UTF-8&nbsp;&nbsp; Spaces: 4&nbsp;&nbsp; ● Ready</span>
+</div>
+</section>
+<footer>
+<span>ASCII FACE STUDIO © 2026</span>
+<span>MADE OF LIGHT & CHARACTERS ✳</span>
+</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
