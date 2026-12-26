@@ -140,10 +140,11 @@
       density, contrast, sharpness and brightness controls
       remain unchanged. Music is optional.
     </p>
-  `  $('openPhotoEffects').addEventListener('click', () => {
+    `;
+
+  $('openPhotoEffects').addEventListener('click', () => {
     window.location.href = 'photo-effects.html';
   });
-    `;
 
   $
   ('openPhotoEffects').addEventListener('click', () => {
