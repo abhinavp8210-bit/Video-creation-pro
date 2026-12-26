@@ -135,3 +135,29 @@
   cursor: pointer;
   letter-spacing: 1px;
 }
+/* FORCE PRO OPTIONS VISIBLE */
+.pro-panel .pro-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 13px !important;
+}
+
+.pro-panel .pro-grid > .pro-field {
+  display: flex !important;
+  flex-direction: column !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.pro-panel #proDuration {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  min-height: 40px;
+}
+
+@media(max-width:480px) {
+  .pro-panel .pro-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
