@@ -35,8 +35,12 @@
   const panel = document.createElement('section');
   panel.className = 'pro-panel';
 
-  panel.innerHTML = `
+    panel.innerHTML = `
     <h3>✦ PRO FEATURES</h3>
+
+    <button type="button" id="openPhotoEffects" class="pro-next-button">
+      ✦ OPEN PHOTO EFFECTS STUDIO →
+    </button>
 
     <div class="pro-grid">
 
