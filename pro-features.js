@@ -142,12 +142,7 @@
     </p>
     `;
 
-  $('openPhotoEffects').addEventListener('click', () => {
-    window.location.href = 'photo-effects.html';
-  });
-
-  $
-  ('openPhotoEffects').addEventListener('click', () => {
+    panel.querySelector('#openPhotoEffects').addEventListener('click', () => {
     window.location.href = 'photo-effects.html';
   });
 
