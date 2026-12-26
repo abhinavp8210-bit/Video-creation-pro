@@ -698,3 +698,36 @@
 
   console.log('ASCII FACE STUDIO PRO FEATURES LOADED');
 })();
+/* TOP PRO FREE BANNER */
+(() => {
+  function addTopProBanner() {
+    if (document.querySelector('.pro-top-banner')) return;
+
+    const layout = document.querySelector('.layout');
+    if (!layout) return;
+
+    const banner = document.createElement('section');
+    banner.className = 'pro-top-banner';
+
+    banner.innerHTML = `
+      <h2>WANT MORE FEATURES?</h2>
+      <p>Unlock all 8 premium creative tools — completely free.</p>
+      <button type="button">PRO FOR FREE — CLICK HERE</button>
+    `;
+
+    layout.parentNode.insertBefore(banner, layout);
+
+    banner.querySelector('button').addEventListener('click', () => {
+      const panel = document.querySelector('.pro-panel');
+      if (panel) {
+        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', addTopProBanner);
+  } else {
+    addTopProBanner();
+  }
+})();
