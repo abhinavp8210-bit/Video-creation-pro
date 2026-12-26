@@ -596,7 +596,7 @@
       );
 
       const height = state.resolution;
-      const width = Math.round(height * 9 / 16);
+      const width = Math.round((height * 9 / 16) / 2) * 2;
 
       const result = await ffmpeg.exec([
         '-i', 'pro-input.webm',
