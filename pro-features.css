@@ -161,3 +161,44 @@
     grid-template-columns: 1fr !important;
   }
 }
+/* PRO CONTROL CENTER - SEPARATE TABLE */
+.pro-panel {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 25px 0 !important;
+  padding: 20px !important;
+  box-sizing: border-box !important;
+}
+
+.pro-panel .pro-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 15px !important;
+}
+
+.pro-panel .pro-field {
+  display: flex !important;
+  visibility: visible !important;
+}
+
+.pro-panel .pro-field select,
+.pro-panel .pro-field input {
+  width: 100% !important;
+  min-height: 42px !important;
+}
+
+.pro-panel .pro-actions {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+@media(max-width:600px) {
+  .pro-panel {
+    padding: 14px !important;
+  }
+
+  .pro-panel .pro-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
