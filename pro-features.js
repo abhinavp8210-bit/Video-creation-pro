@@ -138,13 +138,16 @@
     </p>
   `;
 
-  const status = $('status');
+  const banner = document.querySelector('.pro-top-banner');
+const layout = document.querySelector('.layout');
 
-  if (status && status.parentNode) {
-    status.parentNode.insertBefore(panel, status.nextSibling);
-  } else {
-    canvas.parentNode.insertBefore(panel, canvas.nextSibling);
-  }
+if (banner) {
+  banner.insertAdjacentElement('afterend', panel);
+} else if (layout) {
+  layout.insertAdjacentElement('beforebegin', panel);
+} else {
+  canvas.parentNode.insertBefore(panel, canvas.nextSibling);
+}
 
   // ORIGINAL PHOTO FOR COMPARISON
   function loadOriginalPhoto(file) {
