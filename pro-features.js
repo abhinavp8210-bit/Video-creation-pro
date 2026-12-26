@@ -143,9 +143,12 @@
   `  $('openPhotoEffects').addEventListener('click', () => {
     window.location.href = 'photo-effects.html';
   });
-  $('openPhotoEffects').addEventListener('click', () => {
-  window.location.href = 'photo-effects.html';
-});
+    `;
+
+  $
+  ('openPhotoEffects').addEventListener('click', () => {
+    window.location.href = 'photo-effects.html';
+  });
 
   const layout = document.querySelector('.layout');
 const editor = document.querySelector('.editor');
