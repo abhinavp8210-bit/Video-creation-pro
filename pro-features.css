@@ -202,3 +202,18 @@
     grid-template-columns: 1fr !important;
   }
 }
+
+.pro-next-button {
+  display: block;
+  width: 100%;
+  padding: 16px !important;
+  margin: 15px 0 20px;
+  background: linear-gradient(135deg,#142d35,#101923) !important;
+  border: 1px solid #a5eeea !important;
+  border-radius: 10px;
+  color: #a5eeea !important;
+  font-size: 15px !important;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
