@@ -698,3 +698,22 @@
 
   console.log('ASCII FACE STUDIO PRO FEATURES LOADED');
 })();
+/* PRO BUTTON CLICK FIX */
+(() => {
+  const button = document.querySelector('.pro-top-banner button');
+
+  if (!button) return;
+
+  button.addEventListener('click', () => {
+    const panel = document.querySelector('.pro-panel');
+
+    if (panel) {
+      panel.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    } else {
+      alert('PRO Dashboard abhi setup ho raha hai. Agla step complete karna hai.');
+    }
+  });
+})();
