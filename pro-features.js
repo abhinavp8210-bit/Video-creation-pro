@@ -599,18 +599,20 @@
       const width = Math.round((height * 9 / 16) / 2) * 2;
 
       const result = await ffmpeg.exec([
-        '-i', 'pro-input.webm',
-        '-vf', `scale=${width}:${height}:flags=fast_bilinear`,
-        '-r', '24',
-        '-c:v', 'libx264',
-        '-preset', 'ultrafast',
-        '-crf', '27',
-        '-threads', '1',
-        '-pix_fmt', 'yuv420p',
-        '-movflags', '+faststart',
-        ...(state.musicFile ? [] : ['-an']),
-        'pro-output.mp4'
-      ]);
+  '-i', 'pro-input.webm',
+  '-map', '0:v:0',
+  ...(state.musicFile ? ['-map', '0:a:0?'] : ['-an']),
+  '-vf', `scale=${width}:${height}:flags=fast_bilinear`,
+  '-r', '24',
+  '-c:v', 'libx264',
+  '-preset', 'ultrafast',
+  '-crf', '27',
+  '-threads', '1',
+  '-pix_fmt', 'yuv420p',
+  ...(state.musicFile ? ['-c:a', 'aac', '-b:a', '128k'] : []),
+  '-movflags', '+faststart',
+  'pro-output.mp4'
+]);
 
       if (result !== 0) {
         throw new Error('FFmpeg MP4 conversion failed.');
